@@ -1,0 +1,16 @@
+profile,method,hit,ndcg,regret,violation,no_choice
+medium,P1 trust ranking (local),0.0,0.0053,0.7609,0.0015,0.9917
+medium,P3 CRITCLOUD (local),0.003,0.0051,0.7609,0.003,0.9917
+medium,UPCC + CRITCLOUD,0.2541,0.68,0.2271,0.0732,0.1244
+medium,Centralised MF + CRITCLOUD,0.3575,0.7805,0.1632,0.098,0.0354
+medium,Federated MF + CRITCLOUD,0.3477,0.7547,0.1853,0.132,0.0294
+relaxed,P1 trust ranking (local),0.0,0.0828,0.7444,0.0455,0.8557
+relaxed,P3 CRITCLOUD (local),0.0188,0.0959,0.727,0.0426,0.8557
+relaxed,UPCC + CRITCLOUD,0.4012,0.8322,0.1062,0.0303,0.0664
+relaxed,Centralised MF + CRITCLOUD,0.518,0.9017,0.0685,0.0527,0.0058
+relaxed,Federated MF + CRITCLOUD,0.4719,0.8814,0.0874,0.0714,0.0072
+strict,P1 trust ranking (local),0.0,0.0029,0.7795,0.0016,0.9945
+strict,P3 CRITCLOUD (local),0.0016,0.0029,0.7795,0.0024,0.9945
+strict,UPCC + CRITCLOUD,0.1709,0.5061,0.3489,0.1274,0.1938
+strict,Centralised MF + CRITCLOUD,0.2255,0.6002,0.274,0.1353,0.0902
+strict,Federated MF + CRITCLOUD,0.1907,0.5785,0.3153,0.1883,0.0894
