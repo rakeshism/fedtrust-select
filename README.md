@@ -2,8 +2,7 @@
 
 Code and results for the paper:
 
-> P. K. Mishra, R. R. Kumar, B. Kumari, *Federated trust learning for privacy-preserving cloud service selection under SLA constraints*, submitted to Information Sciences, 2026.
-
+> P. K. Mishra, R. R. Kumar, B. Kumari, *Federated trust learning for privacy-preserving cloud service selection under SLA constraints*.
 Clients learn service trust, response time and throughput together with federated matrix factorisation. Raw logs and a private bias per client stay local. Shared updates are protected by secure aggregation with a minimum-count rule. The predictions feed a filter-first CRITIC–BWM–TOPSIS selection pipeline.
 
 ## Folder layout
